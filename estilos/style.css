@@ -5,3 +5,84 @@
     verde: #49a09d
     lilas: #5f2c82
 */
+
+
+
+/*   CONFIGURAÇÃO PARA TODOS */
+
+@media all {
+    main {
+        
+        margin: auto;
+    }
+
+
+}
+
+
+/*   CELULAR   */
+
+@media screen and (min-width: 100px) and (max-width: 768px) {
+  
+}
+
+
+
+/*   TELAS GRANDES    */
+
+
+@media screen and (min-width: 768px) {
+
+}
+
+
+/*   IMPRESSORA   */
+
+@media print {
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+main {
+    border-radius: 15px;
+    border: 2px solid black;
+
+    height: 300px;
+    width: 300px;
+}
+
+
