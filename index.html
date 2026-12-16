@@ -7,9 +7,50 @@
     <link rel="stylesheet" href="estilos/style.css">
 </head>
 <body>
+
+<header>
+        
+
     <main>
         
+        <h1>Bem-vindo de volta!</h1>
+        <p>Entre com sua conta para continuar</p>
+
+        <form action="login.php">
+
+            <p>
+                <label for="iemail">E-mail: <input type="email" name="email" id="iemail"> </label>
+            </p>
+
+            <p>
+                <label for="isenha">Senha: <input type="password" name="senha" id="isenha"> </label>
+            </p>
+
+            <p id="lembra">
+                <label for="ilembra"><input type="checkbox" name="lembra" id="ilembra">Lembrar-me</label>
+                
+                <a href="#">Esqueceu sua senha?</a>
+            
+            </p>
+
+            <button>
+                ENTRAR
+            </button>
+
+            <p>
+                Não tem conta? 
+                <a href="#">Cadastre aqui</a>
+            </p>
+
+        </form>
+
     </main>
+
+</header>
+
+    
+
+
     
 </body>
 </html>
