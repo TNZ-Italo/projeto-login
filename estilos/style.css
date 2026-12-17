@@ -10,26 +10,35 @@
 * {
     margin: 8px;
     padding: 0px;
+
+main {
+
+
+ /*   position: absolute;
+    background-size: 100% 100%;
+
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%); */
 }
 
 header {
+
+ /*   position: relative; /**/
+
+}
+
+}
+
+main {
 
     text-align: center;
 
     border-radius: 15px;
     border: 2px solid black;
 
-    height: 300px;
-    width: 300px;
-
     background-color: white;
 
-   /* position: absolute;
-    background-size: 100% 100%;
-
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%); */
 }
 
 
@@ -38,20 +47,19 @@ header {
 @media all {
 
 body {
-            height: 100vh ;
+
             background: black url('../imagens/fundo.login.enc') center center no-repeat fixed;
             background-size: cover;
             overflow: hidden;
-
-         /*   position: relative; */
 
     }
 
 
 
 header {
-
+        
         margin: auto;
+
     }
 
 #lembra {
@@ -59,7 +67,7 @@ header {
 }    
 
 button {
-    width: 190px;
+    width: 100px;
     height: 35px;
 
     border-radius: 10px;
@@ -73,13 +81,6 @@ button {
 
 @media screen and (min-width: 100px) and (max-width: 768px) {
   
-header {
-    width:300px;
-    height: 350px;
-  
-    
-}
-
 
 }
 
@@ -90,10 +91,6 @@ header {
 
 @media screen and (min-width: 768px) {
 
-header {
-    width: 40vw;
-    height:69vh;
-    }
 }
 
 
