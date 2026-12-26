@@ -1,5 +1,9 @@
 @charset "UTF-8";
 
+/*  MOBILE FISRT  */
+
+
+
 /*
     Paleta de cores
     verde: #49a09d
@@ -8,111 +12,35 @@
 
 
 * {
-    margin: 8px;
+    margin: 0px;
     padding: 0px;
 
-main {
-
-
- /*   position: absolute;
-    background-size: 100% 100%;
-
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%,-50%); */
-}
-
-header {
-
- /*   position: relative; /**/
+    font-size: 11px;
 
 }
 
+img {
+    float: top;
+    width: 100%;
+    height: 40%;
 }
 
 main {
+    height: 80vh;
+    width: 75vw;
 
-    text-align: center;
+    margin: auto;
+    margin-top: 20px;
 
-    border-radius: 15px;
     border: 2px solid black;
 
-    background-color: white;
-
 }
 
-
-/*   CONFIGURAÇÃO PARA TODOS */
-
-@media all {
-
-body {
-
-            background: black url('../imagens/fundo.login.enc') center center no-repeat fixed;
-            background-size: cover;
-            overflow: hidden;
-
-    }
-
-
-
-header {
-        
-        margin: auto;
-
-    }
-
-#lembra {
-    font-size: small;
-}    
-
-button {
-    width: 100px;
-    height: 35px;
-
-    border-radius: 10px;
-}
-
+#bemvindo {
+    float: bottom;
+    width: 100%;
+    height: 60%;
 
 }
-
-
-/*   CELULAR   */
-
-@media screen and (min-width: 100px) and (max-width: 768px) {
-  
-
-}
-
-
-
-/*   TELAS GRANDES    */
-
-
-@media screen and (min-width: 768px) {
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*   IMPRESSORA   */
-
-@media print {
-
-}
+   
 

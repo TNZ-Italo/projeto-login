@@ -5,53 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media.query.css">
 </head>
 <body>
 
-<header>
-        
-
     <main>
-        
-        <h1>
-            Bem-vindo de volta!
-        </h1>
 
-        <p>
-            Entre com sua conta para continuar
-        </p>
+        <section id="foto">
+            <img src="imagens/gamer.jpg" alt="controle-de-video-game">
 
-        <form action="login.php" method="post">
-
-            <p>
-                <label for="iemail">E-mail: <input type="email" name="email" id="iemail"> </label>
-            </p>
-
-            <p>
-                <label for="isenha">Senha: <input type="password" name="senha" id="isenha"> </label>
-            </p>
-
-            <p id="lembra">
-                <label for="ilembra"><input type="checkbox" name="lembra" id="ilembra">Lembrar-me</label>
-                
-                <a href="#">Esqueceu sua senha?</a>
+        </section>
             
-            </p>
 
-            <button>
-                ENTRAR
-            </button>
+        <section id="bemvindo">
+            <p>Seja bem-vindo, Faça login para continuar</p>
 
-            <p>
-                Não tem conta? 
-                <a href="#">Cadastre aqui</a>
-            </p>
+            <form action="" method="post">
 
-        </form>
+                <p><label for="ilogin"> Login:</label>
+                    <input type="text" name="login" id="ilogin">
+                </p>
+
+                <p><label for="isenha"> Senha:</label>
+                    <input type="password" name="senha" id="isenha">
+                </p>
+
+                <p>
+                    <input type="submit" value="Enviar">
+
+                    <a href="#">Esqueci a senha...</a>
+                </p>
+
+            </form>
+
+        </section>
+
 
     </main>
-
-</header>
 
 
 </body>
